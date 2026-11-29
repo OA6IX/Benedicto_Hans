@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-labelledby="planet-title planet-desc">
+  <title id="planet-title">Orbiting planet</title>
+  <desc id="planet-desc">A glowing violet planet with a golden ring, a small orbiting moon, and twinkling stars.</desc>
+  <defs>
+    <radialGradient id="planet-fill" cx="32%" cy="27%" r="78%"><stop offset="0" stop-color="#f5b4ff"/><stop offset=".45" stop-color="#a36bea"/><stop offset="1" stop-color="#5143b8"/></radialGradient>
+    <linearGradient id="ring-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1a8"/><stop offset=".48" stop-color="#ffb86b"/><stop offset="1" stop-color="#df70ba"/></linearGradient>
+    <clipPath id="planet-clip"><circle cx="150" cy="148" r="57"/></clipPath>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .ring { transform-origin: 150px 150px; transform: rotate(-18deg); }
+    .moon-orbit { transform-origin: 150px 150px; animation: orbit 8s linear infinite; }
+    .planet { animation: float 4s ease-in-out infinite; transform-origin: 150px 148px; }
+    .twinkle { animation: twinkle 2.4s ease-in-out infinite; transform-origin: center; }
+    .twinkle.delay { animation-delay: -1.2s; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes twinkle { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.15); } }
+    @media (prefers-reduced-motion: reduce) { .moon-orbit,.planet,.twinkle { animation: none; } }
+  </style>
+  <g fill="#d9deff">
+    <path class="twinkle" d="M50 75l2.4 6.6L59 84l-6.6 2.4L50 93l-2.4-6.6L41 84l6.6-2.4z"/>
+    <path class="twinkle delay" d="M237 62l1.7 4.6 4.6 1.7-4.6 1.7-1.7 4.6-1.7-4.6-4.6-1.7 4.6-1.7z"/>
+    <circle class="twinkle delay" cx="70" cy="202" r="2.5"/><circle class="twinkle" cx="235" cy="208" r="2"/>
+    <circle cx="216" cy="112" r="1.7" opacity=".65"/><circle cx="87" cy="111" r="1.5" opacity=".65"/>
+  </g>
+  <ellipse cx="150" cy="228" rx="64" ry="9" fill="#080b1c" opacity=".35"/>
+  <g class="planet">
+    <ellipse class="ring" cx="150" cy="151" rx="101" ry="29" fill="none" stroke="url(#ring-fill)" stroke-width="10" opacity=".95"/>
+    <ellipse class="ring" cx="150" cy="151" rx="101" ry="29" fill="none" stroke="#fff4cf" stroke-width="2" opacity=".55"/>
+    <circle cx="150" cy="148" r="57" fill="url(#planet-fill)" filter="url(#glow)"/>
+    <g clip-path="url(#planet-clip)" fill="none" stroke-linecap="round">
+      <path d="M96 130c21 12 43 13 66 3 15-7 28-7 44-2" stroke="#f4c0ff" stroke-width="10" opacity=".34"/>
+      <path d="M91 166c24-11 46-10 65 1 19 11 34 10 55 0" stroke="#382b92" stroke-width="13" opacity=".36"/>
+      <path d="M118 101c-8 17-8 36 1 54 7 14 7 29-1 44" stroke="#fff" stroke-width="5" opacity=".12"/>
+    </g>
+    <circle cx="132" cy="124" r="5" fill="#fff" opacity=".55"/>
+    <ellipse class="ring" cx="150" cy="151" rx="101" ry="29" fill="none" stroke="url(#ring-fill)" stroke-width="10" stroke-dasharray="142 500" stroke-dashoffset="-165" stroke-linecap="round"/>
+  </g>
+  <g class="moon-orbit"><circle cx="150" cy="72" r="9" fill="#ffe8ad"/><circle cx="147" cy="69" r="2.5" fill="#fff9dc" opacity=".8"/></g>
+</svg>
