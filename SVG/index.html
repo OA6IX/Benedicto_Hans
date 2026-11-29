@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2ec">
+  <title>Seven Little Shapes — SVG Gallery</title>
+  <style>
+    :root { color-scheme: light; font-family: "Segoe UI", Arial, sans-serif; color: #29263d; background: #f6f2ec; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 320px; background: radial-gradient(ellipse at 10% 5%, #e8defc 0, transparent 26rem), radial-gradient(ellipse at 95% 40%, #ffe7d4 0, transparent 29rem), #f6f2ec; }
+    .page { width: min(1120px, calc(100% - 40px)); margin: auto; padding: 38px 0 56px; }
+    nav { display: flex; justify-content: space-between; gap: 20px; }
+    nav a, footer a { color: #65518f; font-weight: 700; text-decoration: none; }
+    nav a:hover, footer a:hover { text-decoration: underline; }
+    header { max-width: 700px; padding: 52px 0 30px; }
+    .eyebrow { margin: 0 0 12px; color: #7564ac; font-size: .75rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    h1 { margin: 0; font: 500 clamp(2.8rem, 8vw, 5rem)/.98 Georgia, serif; letter-spacing: -.06em; }
+    .lede { max-width: 58ch; margin: 18px 0 0; color: #696678; line-height: 1.65; }
+    .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    article { overflow: hidden; border: 1px solid #e8e2dd; border-radius: 18px; background: #fffdf9; box-shadow: 0 10px 28px #30294b0b; }
+    .art { display: grid; place-items: center; padding: 14px; background: var(--wash, #f0edf8); }
+    article:nth-child(2) .art { --wash: #f9eee5; }
+    article:nth-child(3) .art { --wash: #eaf2ed; }
+    article:nth-child(4) .art { --wash: #f7edf3; }
+    article:nth-child(5) .art { --wash: #edf1f8; }
+    article:nth-child(6) .art { --wash: #f8f0df; }
+    article:nth-child(7) .art { --wash: #eaf2ed; }
+    svg { display: block; width: 100%; max-width: 200px; height: auto; filter: drop-shadow(0 7px 8px #28243b18); }
+    .copy { padding: 15px 16px 18px; }
+    .number { margin: 0 0 6px; color: #8c82a8; font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    h2 { margin: 0; font: 600 1.18rem Georgia, serif; }
+    .elements { margin: 8px 0 0; color: #6f6c7d; font: .78rem/1.5 ui-monospace, Consolas, monospace; }
+    footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 30px; padding-top: 18px; border-top: 1px solid #ded8d2; color: #858292; font-size: .82rem; }
+    a:focus-visible { outline: 3px solid #a68edc; outline-offset: 4px; }
+    @media (max-width: 900px) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 650px) { .page { width: min(100% - 28px, 460px); padding-top: 24px; } header { padding: 42px 0 26px; } .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .art { padding: 9px; } .copy { padding: 13px; } footer { flex-direction: column; } }
+    @media (max-width: 390px) { .gallery { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav aria-label="Site navigation"><a href="../index.html">Little Shapes</a><a href="../index.html">Back to homepage</a></nav>
+    <header>
+      <p class="eyebrow">A small study in shape and color</p>
+      <h1>Seven little<br>worlds.</h1>
+      <p class="lede">Each illustration is drawn on a 200 × 300 SVG canvas and uses the exact combination of elements shown beneath it. Together, simple shapes become a tiny gallery.</p>
+    </header>
+    <main class="gallery" aria-label="Seven SVG combinations">
+      <article><div class="art"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-labelledby="t1 d1"><title id="t1">Sun and horizon</title><desc id="d1">A sun above several rays and a horizon, drawn with circles and lines.</desc><circle cx="100" cy="105" r="37" fill="#f2b85f"/><line x1="100" y1="36" x2="100" y2="18" stroke="#c77c59" stroke-width="4" stroke-linecap="round"/><line x1="50" y1="55" x2="37" y2="42" stroke="#c77c59" stroke-width="4" stroke-linecap="round"/><line x1="150" y1="55" x2="163" y2="42" stroke="#c77c59" stroke-width="4" stroke-linecap="round"/><line x1="25" y1="224" x2="175" y2="224" stroke="#718b83" stroke-width="5" stroke-linecap="round"/><line x1="48" y1="250" x2="152" y2="250" stroke="#a5b4a1" stroke-width="3" stroke-linecap="round"/></svg></div><div class="copy"><p class="number">01 / Warmth</p><h2>First light</h2><p class="elements">Circle + Line</p></div></article>
+      <article><div class="art"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-labelledby="t2 d2"><title id="t2">Window garden</title><desc id="d2">A round sun and a stack of colorful window-like rectangles.</desc><circle cx="142" cy="57" r="25" fill="#f2bd66"/><rect x="26" y="72" width="112" height="150" rx="8" fill="#8eb6bf"/><rect x="36" y="82" width="92" height="130" rx="4" fill="#d5e6db"/><rect x="26" y="226" width="148" height="16" rx="8" fill="#c7826b"/><rect x="43" y="252" width="114" height="10" rx="5" fill="#e2b79e"/><circle cx="87" cy="144" r="18" fill="#f3d37e"/></svg></div><div class="copy"><p class="number">02 / Frames</p><h2>Window garden</h2><p class="elements">Circle + Rectangle</p></div></article>
+      <article><div class="art"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-labelledby="t3 d3"><title id="t3">Mountain path</title><desc id="d3">A moon and a winding mountain path shown with circles and polylines.</desc><circle cx="145" cy="62" r="23" fill="#f2c56e"/><polyline points="17,220 43,181 62,192 93,115 117,153 139,126 181,220" fill="none" stroke="#72628e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,250 70,230 104,242 139,220 171,235" fill="none" stroke="#8aa993" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="82" r="4" fill="#c987a0"/><circle cx="79" cy="57" r="3" fill="#c987a0"/></svg></div><div class="copy"><p class="number">03 / Paths</p><h2>Mountain path</h2><p class="elements">Polyline + Circle</p></div></article>
+      <article><div class="art"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-labelledby="t4 d4"><title id="t4">Sail on still water</title><desc id="d4">A polygon sailboat floats among elliptical ripples.</desc><ellipse cx="100" cy="233" rx="76" ry="13" fill="#b7d0d5"/><ellipse cx="100" cy="254" rx="52" ry="8" fill="#d4e4dd"/><polygon points="92,70 92,191 42,174" fill="#d88389"/><polygon points="103,101 103,191 157,174" fill="#e9b65f"/><polygon points="33,197 167,197 146,222 55,222" fill="#79698d"/><ellipse cx="151" cy="58" rx="22" ry="29" fill="#f3cc7d"/></svg></div><div class="copy"><p class="number">04 / On the water</p><h2>Little sail</h2><p class="elements">Polygon + Ellipse</p></div></article>
+      <article><div class="art"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-labelledby="t5 d5"><title id="t5">Lantern at dusk</title><desc id="d5">A round glowing light sits inside a lantern made of rectangles and lines.</desc><circle cx="100" cy="105" r="30" fill="#ffda87"/><rect x="55" y="75" width="90" height="132" rx="18" fill="#d18b62" opacity=".8"/><rect x="69" y="91" width="62" height="103" rx="12" fill="#fff0b0"/><line x1="100" y1="35" x2="100" y2="74" stroke="#6e627f" stroke-width="5"/><line x1="56" y1="108" x2="144" y2="108" stroke="#a96e55" stroke-width="4"/><line x1="56" y1="179" x2="144" y2="179" stroke="#a96e55" stroke-width="4"/><circle cx="100" cy="240" r="5" fill="#e4a95c"/></svg></div><div class="copy"><p class="number">05 / Glow</p><h2>Evening lantern</h2><p class="elements">Circle + Line + Rectangle</p></div></article>
+      <article><div class="art"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-labelledby="t6 d6"><title id="t6">Paper peaks</title><desc id="d6">Layered polygon mountains with bright polyline outlines.</desc><polygon points="14,220 64,105 112,220" fill="#d99383"/><polygon points="67,220 132,72 192,220" fill="#8577a4"/><polygon points="115,220 155,139 194,220" fill="#a9b98e"/><polyline points="14,220 64,105 112,220" fill="none" stroke="#fff0df" stroke-width="4" stroke-linejoin="round"/><polyline points="67,220 132,72 192,220" fill="none" stroke="#f8e6d3" stroke-width="4" stroke-linejoin="round"/></svg></div><div class="copy"><p class="number">06 / Peaks</p><h2>Paper mountains</h2><p class="elements">Polyline + Polygon</p></div></article>
+      <article><div class="art"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-labelledby="t7 d7"><title id="t7">A world of shapes</title><desc id="d7">A garden scene combining circles, rectangles, polylines, polygons, and ellipses.</desc><rect x="18" y="18" width="164" height="264" rx="22" fill="#e0ecdf"/><circle cx="148" cy="64" r="24" fill="#f2c76f"/><ellipse cx="102" cy="243" rx="69" ry="13" fill="#b8cdb5"/><polygon points="24,195 72,115 112,170 145,126 178,195" fill="#9382aa"/><polyline points="24,195 72,115 112,170 145,126 178,195" fill="none" stroke="#6e627f" stroke-width="4" stroke-linejoin="round"/><rect x="48" y="184" width="34" height="45" rx="5" fill="#d98c75"/><circle cx="65" cy="171" r="18" fill="#ef9ba2"/><ellipse cx="65" cy="171" rx="7" ry="10" fill="#f4cc70"/><rect x="93" y="211" width="65" height="25" rx="12" fill="#82ad98"/></svg></div><div class="copy"><p class="number">07 / All together</p><h2>Little worlds</h2><p class="elements">Circle + Rectangle + Polyline + Polygon + Ellipse</p></div></article>
+    </main>
+    <footer><span>Seven original graphics · Each SVG is 200 × 300</span><a href="../index.html">Project homepage</a></footer>
+  </div>
+</body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   </html>
