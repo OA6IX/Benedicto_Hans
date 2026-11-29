@@ -16,6 +16,7 @@
     a:hover { transform: translateY(-2px); background: #51447e; }
     a:focus-visible { outline: 3px solid #b39be9; outline-offset: 4px; }
     .arrow { font-size: 1.2rem; }
+    .project-links { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 24px; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
   </style>
 </head>
@@ -23,7 +24,10 @@
   <main>
     <p class="eyebrow">A tiny study in shape &amp; color</p>
     <h1>Little<br>Shapes.</h1>
-    <a href="SVG/index.html">Explore the gallery <span class="arrow" aria-hidden="true">→</span></a>
+    <div class="project-links">
+      <a href="SVG/index.html">Explore the gallery <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="SVG/orbiting-planet.svg">Learning Task 6.2: Animated Planet <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
   </main>
 </body>
 </html>
